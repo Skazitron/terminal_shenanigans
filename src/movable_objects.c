@@ -1,7 +1,6 @@
 #include "headers.h"
 #include <stdarg.h>
 
-char background;
 
 
 struct Movable * create_movable_object(char obj, struct Window * win, int x,

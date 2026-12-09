@@ -16,7 +16,7 @@ objects += event_queue.o
 
 pref_objects = $(addprefix obj/, $(objects))
 
-program: include $(pref_objects) $(headers)
+program: $(pref_objects) $(headers)
 	gcc -o program $+ $(packs) $(extra_flags)
 
 fast: $(pref_objects) $(headers)
